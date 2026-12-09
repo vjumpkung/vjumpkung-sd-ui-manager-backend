@@ -495,6 +495,10 @@
     {
       "name": "Ming Image 0.1 Design Layer",
       "url": "https://raw.githubusercontent.com/vjumpkung/vjump-runpod-notebooks-and-script/refs/heads/main/resource_list/ming_image_design_layer_int8_convrot.json"
+    },
+    {
+      "name": "Ming Image 0.2 Design Layer",
+      "url": "https://raw.githubusercontent.com/vjumpkung/vjump-runpod-notebooks-and-script/refs/heads/main/resource_list/ming_image_design_0_2_layer_int8_convrot.json"
     }
   ],
   "Others": [
