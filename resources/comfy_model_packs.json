@@ -357,6 +357,10 @@
     {
       "name": "Ideogram 4 int8 ConvRot",
       "url": "https://raw.githubusercontent.com/vjumpkung/vjump-runpod-notebooks-and-script/refs/heads/main/resource_list/ideogram_4_int8_convrot.json"
+    },
+    {
+      "name": "Ideogram 4.6 Dev",
+      "url": "https://raw.githubusercontent.com/vjumpkung/vjump-runpod-notebooks-and-script/refs/heads/main/resource_list/ideogram_4_int8_convrot.json"
     }
   ],
   "Microsoft": [
